@@ -1,0 +1,17 @@
+PANDUAN INVESTASI SAHAM UNTUK PEMULA — PAKET LENGKAP
+====================================================
+
+Isi paket:
+1. Panduan-Investasi-Saham-Pemula.pdf   -> versi cetak/baca (6x9 inci, font tertanam)
+2. Panduan-Investasi-Saham-Pemula.epub  -> versi e-reader (HP, tablet, aplikasi buku)
+3. cover.png                            -> gambar sampul resolusi tinggi (1600x2400)
+4. Web (HTML)/                          -> versi baca interaktif (buka index.html)
+
+Cara pakai:
+- PDF  : buka dengan pembaca PDF apa pun.
+- EPUB : buka di Apple Books, Google Play Books, Moon+ Reader, Calibre, dll.
+- Web  : buka folder "Web (HTML)" lalu klik index.html (butuh internet untuk font).
+
+Catatan: isi buku bersifat edukasi umum, bukan rekomendasi atau nasihat
+keuangan/pajak. Setiap investasi mengandung risiko, termasuk kehilangan modal.
+Bagian "Profil Penulis" di Penutup masih kosong untuk diisi sendiri.

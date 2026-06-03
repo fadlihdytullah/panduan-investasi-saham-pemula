@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bab 4 — Mulai Bertransaksi di Ajaib &amp; GoTrade</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="globals.css" />
+</head>
+<body data-chapter="bab-4">
+
+  <div class="reader-progress"></div>
+
+  <header class="reader-topbar">
+    <button class="icon-btn" id="toc-open" aria-label="Buka daftar isi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <span class="tb-title">Bab 4 · Ajaib &amp; GoTrade<small>Panduan Investasi Saham untuk Pemula</small></span>
+    <button class="icon-btn" data-action="font-down" aria-label="Perkecil teks" style="font-size:.78rem;">A−</button>
+    <button class="icon-btn" data-action="font-up" aria-label="Perbesar teks" style="font-size:1.02rem;">A+</button>
+    <button class="icon-btn" data-action="theme" aria-label="Ganti mode baca" title="Ganti mode baca">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <div class="toc-overlay" id="toc-overlay"></div>
+  <nav class="toc-drawer" id="toc-drawer" aria-label="Daftar isi">
+    <div class="toc-head">
+      <div><h2>Daftar Isi</h2><p>Panduan Saham Pemula</p></div>
+      <button class="icon-btn" id="toc-close" aria-label="Tutup daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="toc-list" id="toc-list"></ul>
+  </nav>
+
+  <main class="reading-col">
+    <header class="chapter-head fade-up">
+      <p class="chapter-kicker">Bab Empat</p>
+      <h1 class="chapter-title">Mulai Bertransaksi di Ajaib &amp; GoTrade</h1>
+      <p class="chapter-sub">Akunmu sudah siap. Sekarang saatnya mengenal "kokpit" dan benar-benar membeli saham pertamamu.</p>
+    </header>
+
+    <article class="prose fade-up d1">
+      <p class="has-dropcap">Kita lewati urusan pendaftaran — kamu pasti sudah bisa mengikuti langkah verifikasi di aplikasi. Bab ini langsung ke yang lebih seru: memahami tampilan aplikasi, membaca angka-angka yang muncul, dan mengeksekusi transaksi pertamamu dengan tenang. Kita bahas dua aplikasi: <strong>Ajaib</strong> untuk saham Indonesia dan <strong>GoTrade</strong> untuk saham Amerika.</p>
+
+      <div class="callout">
+        <div class="callout-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          Sebelum lanjut
+        </div>
+        <p>Tampilan dan fitur aplikasi bisa berubah dari waktu ke waktu, begitu pula besaran biaya transaksinya. Anggap bab ini sebagai peta konsep — istilah dan logikanya tetap sama, tapi selalu cek angka dan tata letak terkini langsung di aplikasimu.</p>
+      </div>
+
+      <h2 id="ajaib">Bagian A — Saham Indonesia via Ajaib</h2>
+
+      <h3>Mengenal "kokpit": tampilan utama</h3>
+      <p>Saat membuka halaman sebuah saham, ada beberapa elemen yang akan selalu kamu temui. Kenali namanya supaya tidak bingung:</p>
+      <ul>
+        <li><strong>Watchlist</strong> — daftar pantau berisi saham-saham yang kamu minati, supaya gampang dimonitor tanpa harus mencari ulang.</li>
+        <li><strong>Grafik harga</strong> — pergerakan harga dari waktu ke waktu. Bisa diatur per hari, minggu, bulan, atau tahun.</li>
+        <li><strong>Order book</strong> — "antrean" pesanan beli dan jual yang sedang menunggu di pasar.</li>
+        <li><strong>Bid &amp; Offer</strong> — <em>bid</em> adalah harga tertinggi yang sedang ditawar pembeli; <em>offer</em> (atau <em>ask</em>) adalah harga terendah yang diminta penjual. Transaksi terjadi saat keduanya bertemu.</li>
+      </ul>
+
+      <div class="analogy">
+        <div class="callout-label">Analogi: Pasar Ikan</div>
+        <p>Order book itu seperti suara di pasar ikan. Di satu sisi pembeli berteriak "Aku mau beli di harga 1.000!" (bid), di sisi lain penjual berteriak "Aku lepas di 1.010!" (offer). Selama keduanya belum ketemu, belum ada transaksi. Begitu ada yang mau melepas di harga yang pembeli mau, deal — itulah harga yang tercatat.</p>
+      </div>
+
+      <h3>Satuan transaksi: lot &amp; fraksi harga</h3>
+      <p>Di BEI, saham dibeli per <strong>lot</strong>, dan <strong>1 lot = 100 lembar</strong>. Jadi kalau harga sebuah saham Rp1.000 per lembar, modal minimal untuk 1 lot adalah Rp1.000 × 100 = <strong>Rp100.000</strong> (belum termasuk biaya).</p>
+      <p>Harga saham juga tidak bergerak sembarangan, melainkan dalam kelipatan tertentu yang disebut <strong>fraksi harga</strong> (<em>tick</em>). Semakin tinggi harga sahamnya, semakin besar kelipatan minimal pergerakannya. Kamu tidak perlu menghafal tabelnya — aplikasi otomatis menyesuaikan; cukup tahu bahwa harga "melompat" dalam kelipatan, bukan sembarang angka.</p>
+
+      <h3>Order beli &amp; jual pertama: limit vs market</h3>
+      <p>Saat akan membeli atau menjual, kamu umumnya memilih satu dari dua jenis order:</p>
+      <ul>
+        <li><strong>Limit order</strong> — kamu menentukan sendiri harga yang kamu mau. Pesanan baru tereksekusi kalau pasar menyentuh harga itu. Cocok untuk pemula karena kamu memegang kendali penuh atas harga.</li>
+        <li><strong>Market order</strong> — kamu membeli/menjual di harga pasar yang tersedia saat itu juga. Cepat, tapi kamu kurang mengendalikan harga akhirnya.</li>
+      </ul>
+      <p>Untuk transaksi pertama, banyak investor pemula memilih <em>limit order</em> di harga yang wajar agar terbiasa berpikir "di harga berapa saya mau memiliki saham ini".</p>
+
+      <div class="callout">
+        <div class="callout-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Langkah membeli (umum)
+        </div>
+        <p>Pilih saham → buka halaman order beli → masukkan jumlah lot dan harga (limit) → periksa estimasi total termasuk biaya → konfirmasi. Setelah tereksekusi, sahammu muncul di portofolio. Menjual mengikuti alur yang sama lewat tombol jual.</p>
+      </div>
+
+      <h3>Membaca biaya transaksi</h3>
+      <p>Setiap kali membeli dan menjual, ada <strong>biaya transaksi</strong> (fee) yang dipungut — biasanya berupa persentase kecil dari nilai transaksi, dan umumnya fee jual sedikit lebih besar dari fee beli (karena ada komponen pajak penjualan). Walau kecil, biaya ini nyata, apalagi kalau kamu sering jual-beli. Selalu lihat <strong>estimasi total</strong> sebelum konfirmasi, dan cek tarif terbaru di aplikasimu.</p>
+
+      <h3>Memantau tanpa jadi panik</h3>
+      <p>Setelah punya saham, godaan terbesar adalah mengecek harga tiap jam. Hati-hati: terlalu sering memantau memicu keputusan emosional dan <em>overtrading</em> (jual-beli berlebihan yang menggerus cuan lewat biaya).</p>
+      <ul>
+        <li>Tetapkan jadwal pantau yang wajar (misalnya sekali sepekan), bukan tiap menit.</li>
+        <li>Ingat: kamu membeli bisnis untuk jangka panjang, bukan tiket lotre harian.</li>
+        <li>Naik-turun harian itu normal dan bukan sinyal untuk bertindak.</li>
+      </ul>
+
+      <div class="ornament">❧</div>
+
+      <h2 id="gotrade">Bagian B — Saham AS via GoTrade</h2>
+
+      <p>Logika dasarnya sama dengan Ajaib, tapi ada beberapa hal khas saham AS yang membuatnya terasa berbeda — dan justru menarik untuk pemula bermodal kecil.</p>
+
+      <h3>Tampilan &amp; fitur khas saham AS</h3>
+      <ul>
+        <li><strong>Ticker</strong> — kode singkat saham AS, biasanya berupa huruf. Contoh: Apple = <em>AAPL</em>, Nvidia = <em>NVDA</em>, Microsoft = <em>MSFT</em>.</li>
+        <li><strong>Fractional share</strong> — fitur andalan: kamu bisa membeli <em>pecahan</em> saham. Tidak perlu menebus satu lembar penuh yang harganya bisa ratusan dolar; kamu bisa membeli "secuil" berdasarkan nominal yang kamu mau.</li>
+      </ul>
+
+      <div class="analogy">
+        <div class="callout-label">Analogi: Beli Pizza per Potong</div>
+        <p>Kalau di BEI kamu harus beli "satu loyang" (minimal 1 lot = 100 lembar), di saham AS lewat fractional share kamu bisa beli "per potong" — bahkan "seperdelapan potong". Mau ikut memiliki Apple tapi cuma punya Rp500 ribu? Bisa. Kamu memiliki sebagian kecil dari satu lembar, sesuai nilai yang kamu setor.</p>
+      </div>
+
+      <h3>Top up &amp; konversi rupiah ke dolar</h3>
+      <p>Karena saham AS dihargai dalam dolar, rupiah yang kamu setor (top up) akan dikonversi ke USD. Dua hal yang perlu disadari:</p>
+      <ul>
+        <li><strong>Kurs</strong> — nilai tukar rupiah ke dolar saat konversi. Kurs bergerak setiap hari.</li>
+        <li><strong>Spread</strong> — selisih kecil antara kurs beli dan kurs jual; ini semacam "biaya tak terlihat" dalam proses konversi mata uang.</li>
+      </ul>
+      <p>Artinya, saat menghitung untung-rugi saham AS, ada dua lapis yang bergerak: harga sahamnya (dalam dolar) dan nilai tukarnya (dolar ke rupiah).</p>
+
+      <h3>Order beli pertama (contoh nyata)</h3>
+      <p>Misalkan kamu ingin mulai memiliki Apple (AAPL) dengan modal kecil:</p>
+      <ul>
+        <li>Cari ticker <strong>AAPL</strong> di GoTrade.</li>
+        <li>Pilih beli, lalu masukkan <strong>nominal</strong> yang kamu mau — misalnya senilai Rp500 ribu — bukan jumlah lembar.</li>
+        <li>Aplikasi mengonversi nominal itu ke dolar dan menghitung berapa <em>pecahan</em> lembar AAPL yang kamu dapatkan.</li>
+        <li>Periksa estimasi (termasuk kurs/biaya), lalu konfirmasi. Selamat — kamu kini pemilik secuil Apple.</li>
+      </ul>
+
+      <h3>Pajak dividen 30%</h3>
+      <p>Sebagai investor asing, dividen dari saham AS umumnya dipotong pajak (<em>withholding tax</em>) hingga 30% di sumbernya. Ini terjadi otomatis. Kamu tidak perlu mengurusnya secara manual untuk memahami buku ini; cukup <strong>sadari</strong> bahwa dividen "bersih" yang kamu terima sudah dipotong, terutama bila strategimu mengejar dividen.</p>
+
+      <h3>Jam bursa: sesi malam WIB</h3>
+      <p>Karena perbedaan zona waktu, bursa AS aktif saat sebagian besar dari kita di Indonesia sudah malam. Konsekuensinya: order yang kamu pasang siang hari WIB umumnya baru diproses saat sesi AS dibuka (malam WIB). Tidak masalah untuk investor jangka panjang — kamu tidak perlu begadang demi memantau layar.</p>
+
+      <div class="callout">
+        <div class="callout-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Tenang soal jam
+        </div>
+        <p>Kamu tidak harus online saat pasar buka. Investor jangka panjang cukup memasang order dan membiarkannya diproses sesuai jadwal bursa. Jangan korbankan tidurmu demi mengejar pergerakan harga semalam.</p>
+      </div>
+
+      <div class="ornament">❧</div>
+
+      <div class="takeaway">
+        <h3>Ringkasan Bab 4</h3>
+        <ul>
+          <li>Kenali "kokpit": watchlist, grafik, order book, serta bid &amp; offer.</li>
+          <li>Di Ajaib (BEI): beli per lot (1 lot = 100 lembar), harga bergerak dalam fraksi; pakai limit order untuk kendali harga.</li>
+          <li>Selalu cek estimasi total termasuk biaya sebelum konfirmasi; hindari overtrading.</li>
+          <li>Di GoTrade (AS): ada ticker dan fractional share — bisa beli "secuil" saham raksasa per nominal rupiah.</li>
+          <li>Sadari kurs &amp; spread saat top up, pajak dividen s.d. 30%, dan jam bursa AS yang jatuh malam WIB.</li>
+        </ul>
+      </div>
+
+      <div class="action-step">
+        <span class="as-icon">📱</span>
+        <div>
+          <h4>Action Step</h4>
+          <p>Buka salah satu aplikasi dan tambahkan 1–2 saham ke watchlist (boleh perusahaan favoritmu dari action step Bab 1). Belum perlu membeli — cukup amati order book, bid/offer, dan grafiknya. Kamu sedang membiasakan diri dengan "kokpit".</p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <nav class="chapter-nav" id="chapter-nav" aria-label="Navigasi bab"></nav>
+
+  <script src="reader.js"></script>
+</body>
+</html>

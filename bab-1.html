@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bab 1 — Mengenal Dunia Saham dari Nol</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="globals.css" />
+</head>
+<body data-chapter="bab-1">
+
+  <div class="reader-progress"></div>
+
+  <!-- Topbar -->
+  <header class="reader-topbar">
+    <button class="icon-btn" id="toc-open" aria-label="Buka daftar isi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <span class="tb-title">Bab 1 · Mengenal Dunia Saham<small>Panduan Investasi Saham untuk Pemula</small></span>
+    <button class="icon-btn" data-action="font-down" aria-label="Perkecil teks" style="font-size:.78rem;">A−</button>
+    <button class="icon-btn" data-action="font-up" aria-label="Perbesar teks" style="font-size:1.02rem;">A+</button>
+    <button class="icon-btn" data-action="theme" aria-label="Ganti mode baca" title="Ganti mode baca">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <!-- Drawer Daftar Isi -->
+  <div class="toc-overlay" id="toc-overlay"></div>
+  <nav class="toc-drawer" id="toc-drawer" aria-label="Daftar isi">
+    <div class="toc-head">
+      <div><h2>Daftar Isi</h2><p>Panduan Saham Pemula</p></div>
+      <button class="icon-btn" id="toc-close" aria-label="Tutup daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="toc-list" id="toc-list"></ul>
+  </nav>
+
+  <!-- Isi Bab -->
+  <main class="reading-col">
+    <header class="chapter-head fade-up">
+      <p class="chapter-kicker">Bab Satu</p>
+      <h1 class="chapter-title">Mengenal Dunia Saham dari Nol</h1>
+      <p class="chapter-sub">Sebelum ikut-ikutan beli, pahami dulu apa yang sebenarnya kamu beli.</p>
+    </header>
+
+    <article class="prose fade-up d1">
+      <p class="has-dropcap">Coba bayangkan teman kamu punya kedai kopi yang ramai. Antrean panjang, menu laris, tapi dia kekurangan modal untuk buka cabang kedua. Lalu dia menawarkan: "Mau ikut patungan? Kamu kasih modal, nanti kamu jadi pemilik sebagian kedai ini, dan dapat bagian dari untungnya." Kalau kamu setuju dan ikut menaruh uang, selamat — kamu baru saja melakukan sesuatu yang secara konsep sama persis dengan membeli saham.</p>
+
+      <p>Saham, pada intinya, sesederhana itu: <strong>bukti kepemilikan atas sebuah perusahaan.</strong> Ketika kamu membeli saham sebuah perusahaan, kamu tidak sedang membeli "angka yang naik-turun di aplikasi". Kamu sedang membeli sepotong kecil bisnis sungguhan — lengkap dengan gedungnya, mereknya, karyawannya, dan yang paling penting, kemampuannya menghasilkan untung.</p>
+
+      <h2>Apa Itu Saham, Sebenarnya?</h2>
+
+      <p>Perusahaan besar butuh modal besar. Daripada hanya berutang ke bank, mereka bisa "memecah" kepemilikan perusahaan menjadi jutaan bahkan miliaran potongan kecil, lalu menjualnya ke publik. Satu potongan kecil itulah yang disebut <strong>saham</strong> (dalam bahasa Inggris: <em>stock</em> atau <em>share</em>). Orang yang memilikinya disebut <strong>pemegang saham</strong> (<em>shareholder</em>).</p>
+
+      <div class="analogy">
+        <div class="callout-label">Analogi: Patungan Warung</div>
+        <p>Anggap sebuah warung dipecah jadi 1.000 potongan kepemilikan. Kalau kamu pegang 10 potongan, berarti kamu memiliki 1% warung itu. Kalau warungnya untung Rp100 juta setahun, secara hak kamu "berhak" atas 1%-nya. Kamu nggak ikut masak atau jaga kasir — tapi kamu ikut menikmati hasilnya sebagai pemilik. Saham bekerja persis seperti itu, hanya skalanya perusahaan besar dan "potongannya" bisa dibeli-jual lewat aplikasi.</p>
+      </div>
+
+      <p>Ketika perusahaan menjual sahamnya ke publik untuk pertama kali, prosesnya disebut <strong>IPO</strong> (<em>Initial Public Offering</em>). Setelah itu, sahamnya bisa diperjualbelikan antar-investor di tempat yang namanya <strong>bursa efek</strong> — di Indonesia ada Bursa Efek Indonesia (BEI), di Amerika ada NYSE dan NASDAQ. Bursa inilah "pasar" tempat kamu nanti bertransaksi lewat aplikasi seperti Ajaib atau GoTrade.</p>
+
+      <div class="callout">
+        <div class="callout-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          Kenapa harga saham naik-turun?
+        </div>
+        <p>Sederhananya: hukum permintaan dan penawaran. Kalau banyak orang ingin membeli saham perusahaan tertentu (karena bisnisnya dianggap makin bagus), harganya naik. Kalau banyak yang ingin menjual, harganya turun. Di balik pergerakan itu, yang sehat adalah harga yang bergerak mengikuti kinerja bisnis — bukan sekadar gosip atau hype sesaat.</p>
+      </div>
+
+      <h2>Saham Itu Judi atau Investasi?</h2>
+
+      <p>Ini pertanyaan yang hampir selalu muncul, apalagi setelah dengar cerita orang "rugi besar di saham". Jawabannya tergantung <em>cara</em> kamu memperlakukannya. Saham bisa jadi investasi yang masuk akal, tapi bisa juga berubah jadi judi kalau kamu memperlakukannya seperti mesin slot.</p>
+
+      <div class="myth-fact">
+        <div class="mf-myth">
+          <h4>✗ Mitos</h4>
+          <p>"Main saham itu untung-untungan, sama aja kayak judi. Beli yang lagi ramai, berharap besok naik."</p>
+        </div>
+        <div class="mf-fact">
+          <h4>✓ Fakta</h4>
+          <p>Judi punya ekspektasi hasil negatif dan tanpa dasar. Investasi saham didasari analisis bisnis nyata — kamu membeli perusahaan yang menghasilkan untung dari waktu ke waktu. Yang membedakan bukan instrumennya, tapi keputusannya.</p>
+        </div>
+      </div>
+
+      <p>Perbedaan kuncinya ada pada <strong>dasar pengambilan keputusan</strong>. Penjudi bertaruh tanpa tahu apa yang dia beli. Investor membeli karena memahami bisnisnya, tahu kenapa ia membeli, dan punya rencana. Sepanjang buku ini, tujuan kita adalah memindahkan kamu dari kursi penjudi ke kursi investor.</p>
+
+      <h2>Dari Mana Cuannya? Capital Gain &amp; Dividen</h2>
+
+      <p>Sebagai pemilik sebagian perusahaan, ada dua cara utama saham memberi keuntungan ke kamu:</p>
+
+      <h3>1. Capital Gain — selisih harga</h3>
+      <p>Ini yang paling sering dibayangkan orang. Kamu beli saham di harga Rp1.000, lalu beberapa waktu kemudian harganya jadi Rp1.400. Selisih Rp400 itulah <strong>capital gain</strong> — keuntungan dari kenaikan harga, yang baru benar-benar jadi milikmu saat kamu menjualnya. (Kalau harganya malah turun ke Rp800 dan kamu jual, itu kebalikannya: <em>capital loss</em>.)</p>
+
+      <h3>2. Dividen — bagi hasil</h3>
+      <p>Sebagian perusahaan yang sudah untung membagikan sebagian labanya kepada pemegang saham secara rutin. Inilah <strong>dividen</strong> — mirip "bagi hasil" dari warung tadi. Kamu bisa dapat dividen tanpa harus menjual sahammu. Tidak semua perusahaan membagi dividen; perusahaan yang sedang tumbuh pesat sering memilih memutar kembali labanya untuk ekspansi.</p>
+
+      <div class="stat-row">
+        <div class="stat-card">
+          <div class="sc-num">2</div>
+          <div class="sc-label">Sumber keuntungan: capital gain + dividen</div>
+        </div>
+        <div class="stat-card">
+          <div class="sc-num">Rp0</div>
+          <div class="sc-label">Untung baru nyata saat direalisasikan / dividen masuk</div>
+        </div>
+        <div class="stat-card">
+          <div class="sc-num">∞</div>
+          <div class="sc-label">Bisa ditahan bertahun-tahun: kekuatan compounding</div>
+        </div>
+      </div>
+
+      <h2>Investasi, Trading, atau Spekulasi?</h2>
+
+      <p>Tiga kata ini sering dipakai bergantian, padahal jiwanya berbeda. Memahami bedanya akan menentukan gaya kamu nanti.</p>
+
+      <ul>
+        <li><strong>Investasi</strong> — membeli saham perusahaan bagus dan menahannya untuk jangka panjang (tahunan), bertaruh pada pertumbuhan bisnisnya. Fokus: <em>nilai perusahaan</em>.</li>
+        <li><strong>Trading</strong> — membeli dan menjual dalam waktu lebih singkat (harian sampai mingguan) untuk memanfaatkan pergerakan harga. Fokus: <em>momentum harga</em>. Butuh waktu, disiplin, dan analisis teknikal yang serius.</li>
+        <li><strong>Spekulasi</strong> — membeli sesuatu hanya karena "lagi naik" atau ikut FOMO, tanpa dasar yang jelas. Fokus: <em>harapan</em>. Ini yang paling dekat dengan judi.</li>
+      </ul>
+
+      <div class="callout">
+        <div class="callout-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg>
+          Untuk pemula
+        </div>
+        <p>Buku ini berfokus pada <strong>investasi</strong>, bukan trading harian. Kenapa? Karena investasi jangka panjang berbasis fundamental lebih ramah pemula, lebih hemat waktu, dan secara historis lebih bersahabat dengan ketenangan mentalmu. Trading bisa kamu pelajari nanti setelah fondasinya kuat.</p>
+      </div>
+
+      <h2>Memahami Risiko (dan Cara Menjinakkannya)</h2>
+
+      <p>Tidak ada investasi tanpa risiko — termasuk saham. Harga bisa turun, perusahaan bisa merugi, bahkan bisa bangkrut. Tapi risiko bukan alasan untuk takut; risiko adalah sesuatu yang <strong>dikelola</strong>, bukan dihindari mati-matian. Ini beberapa prinsip dasarnya:</p>
+
+      <ul>
+        <li><strong>Pakai "uang dingin".</strong> Hanya investasikan uang yang tidak kamu butuhkan dalam waktu dekat. Jangan pakai uang sewa kos atau dana darurat.</li>
+        <li><strong>Jangan taruh semua telur dalam satu keranjang.</strong> Sebar ke beberapa saham/sektor (diversifikasi). Kalau satu jatuh, portofoliomu tidak ikut tumbang.</li>
+        <li><strong>Investasikan pada yang kamu pahami.</strong> Kalau kamu tidak bisa menjelaskan kenapa kamu membeli sebuah saham, itu tanda kamu belum siap membelinya.</li>
+        <li><strong>Berpikir jangka panjang.</strong> Naik-turun harian itu wajar. Yang penting arah bisnisnya dalam hitungan tahun.</li>
+      </ul>
+
+      <p>Kabar baiknya: seluruh bab berikutnya dalam buku ini pada dasarnya adalah alat untuk mengelola risiko ini — mulai dari membaca laporan keuangan, menganalisis fundamental, sampai mengatur portofolio dan psikologi.</p>
+
+      <div class="ornament">❧</div>
+
+      <div class="takeaway">
+        <h3>Ringkasan Bab 1</h3>
+        <ul>
+          <li>Saham = bukti kepemilikan sebagian perusahaan, bukan sekadar angka di layar.</li>
+          <li>Saham jadi judi atau investasi tergantung dasar keputusanmu, bukan instrumennya.</li>
+          <li>Keuntungan datang dari dua sumber: <strong>capital gain</strong> (selisih harga) dan <strong>dividen</strong> (bagi hasil).</li>
+          <li>Kenali bedanya investasi, trading, dan spekulasi — buku ini fokus pada investasi.</li>
+          <li>Risiko itu dikelola, bukan dihindari: uang dingin, diversifikasi, paham yang dibeli, dan berpikir jangka panjang.</li>
+        </ul>
+      </div>
+
+      <div class="action-step">
+        <span class="as-icon">🎯</span>
+        <div>
+          <h4>Action Step</h4>
+          <p>Tulis di catatan HP-mu: satu perusahaan yang produknya kamu pakai hampir tiap hari (misal aplikasi, makanan, atau gadget). Itu calon "saham yang kamu pahami" pertama yang akan kita bedah di bab-bab berikutnya.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Navigasi antar bab -->
+  <nav class="chapter-nav" id="chapter-nav" aria-label="Navigasi bab"></nav>
+
+  <script src="reader.js"></script>
+</body>
+</html>
